@@ -1,0 +1,21 @@
+<resources>
+
+    <style name="AppTheme" parent="Theme.Material3.DayNight">
+        <!-- Cores Primárias -->
+        <item name="colorPrimary">@color/azul_principal</item>
+        <item name="colorOnPrimary">@color/branco</item>
+
+        <!-- Cores Secundárias -->
+        <item name="colorSecondary">@color/verde_agua</item>
+        <item name="colorOnSecondary">@color/branco</item>
+
+        <!-- Cores de Fundo -->
+        <item name="android:colorBackground">@color/branco</item>
+        <item name="colorOnBackground">@color/azul_principal</item>
+
+        <!-- Cores de Superfície -->
+        <item name="colorSurface">@color/branco</item>
+        <item name="colorOnSurface">@color/azul_principal</item>
+    </style>
+
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ProjetoCadastro</string>
+    <string name="nome">Nome</string>
+    <string name="email">Email</string>
+    <string name="telefone">Telefone</string>
+    <string name="endereco">Endereço</string>
+    <string name="adicionar_usuario">Adicionar Usuário</string>
+    <string name="atualizar_usuario">Atualizar Usuário</string>
+    <string name="excluir_usuario">Excluir Usuário</string>
+    <string name="excluir">Excluir</string>
+    <string name="preencha_todos_os_campos">Preencha todos os campos</string>
+    <string name="operacao_realizada_com_sucesso">Operação realizada com sucesso</string>
+    <string name="selecione_um_usuario">Selecione um usuário</string>
+    <string name="pesquisar">Pesquisar</string>
+    <string name="pesquisar_usuarios">Pesquisar Usuários</string>
+    <string name="nome_do_usuario">Nome do Usuário</string>
+    <string name="email_do_usuario">Email do Usuário</string>
+    <string name="telefone_do_usuario">Telefone do Usuário</string>
+    <string name="endereco_do_usuario">Endereço do Usuário</string>
+    <string name="email_invalido">Email Inválido</string>
+    <string name="telefone_invalido">Telefone Inválido</string>
+    <string name="editar">Editar</string>
+</resources>
